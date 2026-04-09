@@ -290,6 +290,283 @@
 
         .reveal { opacity: 0; transform: translateY(40px); transition: var(--transition); }
         .reveal.active { opacity: 1; transform: translateY(0); }
+
+        /* --- TESTIMONIALS SECTION --- */
+        .testimonials-section {
+            padding: 120px 5%;
+            background: linear-gradient(135deg, rgba(169, 209, 247, 0.05) 0%, rgba(45, 212, 191, 0.05) 100%);
+        }
+
+        .testimonials-header {
+            text-align: center;
+            margin-bottom: 6rem;
+        }
+
+        .testimonials-header h2 {
+            font-size: 3.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .testimonial-card {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            padding: 3rem;
+            border-radius: 20px;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .testimonial-card::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 4px;
+            background: var(--primary-gradient);
+        }
+
+        .testimonial-card:hover {
+            background: rgba(255,255,255,0.08);
+            border-color: #A9D1F7;
+            transform: translateY(-10px);
+        }
+
+        .testimonial-stars {
+            color: #FFD700;
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+            letter-spacing: normal;
+        }
+
+        .testimonial-text {
+            font-size: 0.95rem;
+            color: var(--text-main);
+            text-transform: none;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--primary-gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            color: var(--bg-dark);
+        }
+
+        .author-info h4 {
+            font-size: 0.9rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .author-info p {
+            font-size: 0.75rem;
+            color: var(--text-dim);
+            text-transform: none;
+        }
+
+        /* --- RESULTS SECTION --- */
+        .results-section {
+            padding: 120px 5%;
+            background: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.1) 100%);
+        }
+
+        .results-header {
+            text-align: center;
+            margin-bottom: 6rem;
+        }
+
+        .results-header h2 {
+            font-size: 3.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .result-item {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .result-number {
+            font-size: 3.5rem;
+            font-weight: 800;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+
+        .result-label {
+            font-size: 0.95rem;
+            color: var(--text-dim);
+            text-transform: none;
+            line-height: 1.6;
+        }
+
+        /* --- FAQ SECTION --- */
+        .faq-section {
+            padding: 120px 5%;
+        }
+
+        .faq-header {
+            text-align: center;
+            margin-bottom: 6rem;
+        }
+
+        .faq-header h2 {
+            font-size: 3.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            margin-bottom: 1.5rem;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        .faq-item:hover {
+            border-color: #A9D1F7;
+        }
+
+        .faq-question {
+            padding: 2rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: var(--transition);
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .faq-question:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .faq-toggle {
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--primary-gradient);
+            border-radius: 50%;
+            color: var(--bg-dark);
+            font-weight: 800;
+            transition: var(--transition);
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+        }
+
+        .faq-answer-content {
+            padding: 0 2rem 2rem;
+            font-size: 0.95rem;
+            color: var(--text-dim);
+            text-transform: none;
+            line-height: 1.8;
+        }
+
+        /* --- FLOATING WHATSAPP BUTTON --- */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #25D366, #20BA5A);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 999;
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+            transition: var(--transition);
+            animation: float-animation 3s ease-in-out infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 15px 40px rgba(37, 211, 102, 0.6);
+        }
+
+        .whatsapp-float svg {
+            width: 30px;
+            height: 30px;
+            fill: white;
+        }
+
+        @keyframes float-animation {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* IMPROVED RESPONSIVE */
+        @media (max-width: 992px) {
+            .testimonials-header h2,
+            .results-header h2,
+            .faq-header h2 { font-size: 2.5rem; }
+
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                bottom: 20px;
+                right: 20px;
+            }
+
+            .whatsapp-float svg {
+                width: 24px;
+                height: 24px;
+            }
+        }
     </style>
 </head>
 <body>
@@ -376,6 +653,129 @@
         </div>
     </section>
 
+    <!-- RESULTS -->
+    <section class="results-section">
+        <div class="results-header">
+            <h2>RESULTADOS QUE<br>COMPROVAM</h2>
+            <p style="color: var(--text-dim); font-size: 1rem; text-transform: none; letter-spacing: normal;">Dados reais de pacientes tratados com nossa metodologia de alta performance</p>
+        </div>
+        <div class="results-grid">
+            <div class="result-item reveal">
+                <div class="result-number">92%</div>
+                <div class="result-label">De alívio de dor em até 4 semanas</div>
+            </div>
+            <div class="result-item reveal">
+                <div class="result-number">87%</div>
+                <div class="result-label">De redução de frequência em crises</div>
+            </div>
+            <div class="result-item reveal">
+                <div class="result-number">200+</div>
+                <div class="result-label">Pacientes transformados</div>
+            </div>
+            <div class="result-item reveal">
+                <div class="result-number">0</div>
+                <div class="result-label">Necessidade de cirurgia pós-tratamento</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials-section">
+        <div class="testimonials-header">
+            <h2>O QUE NOSSOS<br>PACIENTES DIZEM</h2>
+            <p style="color: var(--text-dim); font-size: 1rem; text-transform: none; letter-spacing: normal;">Histórias de transformação e recuperação</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card reveal">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"Sofria com hérnia de disco há 3 anos. Aqui recuperei minha qualidade de vida sem cirurgia. Muito grato!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">RM</div>
+                    <div class="author-info">
+                        <h4>Ricardo M.</h4>
+                        <p>Maracaí, SP</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card reveal">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"O ciático me impedia de trabalhar. Em 3 semanas de tratamento, voltei 100% às minhas atividades."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">FS</div>
+                    <div class="author-info">
+                        <h4>Fernanda S.</h4>
+                        <p>Maracaí, SP</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card reveal">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"Profissional muito dedicado. A dra. Damares realmente entende de coluna. Super recomendo!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">JP</div>
+                    <div class="author-info">
+                        <h4>João P.</h4>
+                        <p>Maracaí, SP</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+        <div class="faq-header">
+            <h2>DÚVIDAS<br>FREQUENTES</h2>
+            <p style="color: var(--text-dim); font-size: 1rem; text-transform: none; letter-spacing: normal;">Tudo que você precisa saber sobre nosso tratamento</p>
+        </div>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Quantas sessões são necessárias?</span>
+                    <div class="faq-toggle">+</div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        O número de sessões varia conforme a gravidade do caso. Em média, pacientes com dor aguda melhoram em 4-6 sessões. Casos crônicos podem exigir 8-12 sessões. Uma avaliação personalizada determina o protocolo ideal.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Preciso de encaminhamento médico?</span>
+                    <div class="faq-toggle">+</div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Não é obrigatório, mas recomendado ter diagnóstico recente (ressonância ou tomografia) para melhorar a precisão do tratamento. Caso não tenha, posso indicar profissionais parceiros para avaliação.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Qual o valor do tratamento?</span>
+                    <div class="faq-toggle">+</div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Oferecemos pacotes personalizados conforme as necessidades. Para detalhes sobre investimento, entre em contato via WhatsApp. Temos opções de desconto para pacientes contínuos.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>É seguro fazer fisioterapia com hérnia de disco?</span>
+                    <div class="faq-toggle">+</div>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Absolutamente. Fisioterapia especializada em coluna é exatamente o tratamento recomendado pela medicina. Nossos protocolos são baseados em evidência científica e totalmente seguros.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- FOOTER -->
     <footer>
         <div class="footer-wrap">
@@ -401,6 +801,11 @@
         </div>
     </footer>
 
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/5518997746432" target="_blank" class="whatsapp-float" title="Fale conosco no WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M12.012 2c-5.508 0-9.987 4.479-9.987 9.987 0 1.763.462 3.421 1.262 4.853l-1.287 4.712 4.818-1.263c1.4.774 2.991 1.213 4.685 1.213 5.507 0 9.988-4.479 9.988-9.987 0-5.508-4.481-9.987-9.988-9.987zm5.847 14.126c-.244.686-1.42 1.259-1.97 1.341-.497.075-1.146.134-3.32-.765-2.778-1.15-4.571-3.973-4.71-4.159-.138-.184-1.127-1.498-1.127-2.857 0-1.359.711-2.026.965-2.296.254-.27.55-.339.734-.339.183 0 .367.001.528.009.167.008.393-.063.615.474.228.552.78 1.905.847 2.043.068.138.113.3.023.483-.09.184-.136.299-.271.458-.135.158-.284.354-.406.474-.135.135-.278.283-.12.553.158.27.7 1.153 1.503 1.868.914.814 1.686 1.066 1.923 1.185.237.119.376.1.514-.059.138-.159.591-.689.749-.923.158-.235.316-.197.53-.119.215.078 1.36.643 1.596.76.237.118.395.177.451.273.057.095.057.551-.186 1.237z"/></svg>
+    </a>
+
     <script>
         // REVEAL
         function reveal() {
@@ -424,6 +829,23 @@
                 const yAxis = (window.innerHeight / 2 - e.pageY) / 40;
                 spine.style.transform = `rotateY(${xAxis}deg) rotateX(${-yAxis}deg)`;
             }
+        });
+
+        // FAQ TOGGLE
+        document.querySelectorAll('.faq-item').forEach(item => {
+            item.querySelector('.faq-question').addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                
+                // Close all others
+                document.querySelectorAll('.faq-item').forEach(i => {
+                    i.classList.remove('active');
+                });
+                
+                // Toggle current
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
         });
     </script>
 </body>
